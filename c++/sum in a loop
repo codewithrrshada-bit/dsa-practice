@@ -1,0 +1,26 @@
+#include<iostream>
+using namespace std;
+int main (){
+
+    int i = 1;
+    int n = 50;
+    int sum = 0;
+
+    // for(i=1;i<=n;i++){
+    //     // sum = sum + i;
+    //     // or
+    //     sum += i;
+        
+    // }
+    // cout<<"sum = "<<sum;
+    // cout<<endl;
+    while(i<=n){
+        sum += i;
+        i++;
+       
+    } cout<<" sum = "<< sum <<endl;
+
+    
+    return 0;
+
+}
