@@ -1,0 +1,32 @@
+#include<iostream>
+using namespace std;
+int main (){
+    // WHILE LOOP
+
+    // int i = 1;
+    // int n = 5;
+
+    // while(i<=n){
+    //     cout<<i<<"   ";
+    //     i++;
+
+    // }
+    // cout << endl;
+
+    // FOR LOOP
+
+    int i;
+    int n;
+
+    cout<< "how many no. :";
+    cin >> n;
+
+
+    for(i=1;i<=n;i++){
+        cout<<i<<" ";
+
+    }
+    return 0;
+
+
+}
